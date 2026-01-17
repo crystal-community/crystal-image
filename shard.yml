@@ -1,0 +1,9 @@
+name: image
+version: 0.1.0
+
+authors:
+  - Ali Naqvi <syed.alinaqvi@gmail.com>
+
+crystal: ">= 1.0.0"
+
+license: MIT
